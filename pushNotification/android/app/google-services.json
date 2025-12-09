@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "367560513488",
+    "project_id": "noti-push-7a14e",
+    "storage_bucket": "noti-push-7a14e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367560513488:android:3393d88f05f1f8c4254bd5",
+        "android_client_info": {
+          "package_name": "com.example.examen_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbOyF-Gq5f8xrYeOleMkVISaQ7lIWvc_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367560513488:android:b37a2f875133f853254bd5",
+        "android_client_info": {
+          "package_name": "com.example.push_notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbOyF-Gq5f8xrYeOleMkVISaQ7lIWvc_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
